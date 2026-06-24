@@ -1,0 +1,9 @@
+{
+    "scan_path": "./",
+    "output_file": "result.txt",
+    "support_types": [
+        ".txt",
+        ".pdf"
+    ],
+    "test": "addition"
+}
